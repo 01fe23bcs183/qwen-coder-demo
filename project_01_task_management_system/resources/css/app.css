@@ -1,0 +1,35 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Additional custom styles for the task management system */
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.task-card {
+    transition: transform 0.2s;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.priority-high { color: #dc3545; }
+.priority-medium { color: #fd7e14; }
+.priority-low { color: #28a745; }
+.status-pending { color: #ffc107; }
+.status-in-progress { color: #007bff; }
+.status-completed { color: #28a745; }
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.jumbotron {
+    border-radius: 0.5rem;
+}
